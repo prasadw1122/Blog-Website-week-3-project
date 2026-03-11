@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create / Edit Post</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <a class="logo" href="index.html">My<span>Blog</span></a>
+      <div class="nav-actions">
+        <a class="btn" href="index.html">← Back</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <form id="postForm" class="card form-card">
+      <h2 id="formTitle">Create Post</h2>
+
+      <label for="title">Title</label>
+      <input id="title" type="text" placeholder="e.g., How I built a LocalStorage blog" required />
+
+      <label for="content">Content</label>
+      <textarea id="content" rows="10" placeholder="Write your story..." required></textarea>
+
+      <div class="row">
+        <div class="col">
+          <label for="image">Cover Image (optional)</label>
+          <input id="image" type="file" accept="image/*" />
+        </div>
+        <div class="col preview">
+          <img id="previewImg" alt="Preview" />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="btn primary" id="saveBtn">Save</button>
+        <button type="button" class="btn danger hidden" id="deleteBtn">Delete</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="container footer">
+    <p>💫Built by Pratik Jumle with patience💫</p>
+  </footer>
+
+  <script src="form.js"></script>
+</body>
+</html>

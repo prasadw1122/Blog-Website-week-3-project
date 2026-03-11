@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Blog — LocalStorage Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <h1 class="logo">My<span>Blog</span></h1>
+      <div class="nav-actions">
+        <input id="searchInput" type="search" placeholder="Search posts..." />
+        <a class="btn primary" href="add.html">+ New Post</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="emptyState" class="empty hidden">
+      <h2>No posts yet</h2>
+      <p>Create your first blog post to get started.</p>
+      <a class="btn primary" href="add.html">Write a Post</a>
+    </section>
+
+    <section id="postsGrid" class="grid"></section>
+  </main>
+
+  <footer class="container footer">
+    <p>💫Built by Pratik Jumle with patience💫</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
